@@ -1,9 +1,9 @@
 :root{
-    --cor-fundo: #00ffe5;
-    --cor-principal: #3c6284;
-    --cor-secundaria: #6e00fe;
-    --cor-destaque: #000000;
-    --cor-texto:#ffffff;
+    --cor-fundo: #120e4d;
+    --cor-principal: #8302ec;
+    --cor-secundaria: #040018;
+    --cor-destaque: #fffbfb;
+    --cor-texto:#faf1f1;
 }
 
 body{
@@ -24,4 +24,18 @@ body{
 
 h1{
     color: var(--cor-destaque);
+}
+
+button{
+    background-color: var(--cor-secundaria);
+    color: var(--cor-texto);
+    border: none;
+    border-radius: 15px;
+    padding: 15px;
+    transition: backgroud-color 0.3s;
+}
+
+button:hover{
+    background-color: (var--cor-destaque);
+    color:  var(--cor-principal);
 }

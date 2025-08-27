@@ -6,38 +6,38 @@ const textoResultado = document.querySelector(".texto-resultado");
 
 const perguntas = [
     {
-        enunciado: "Pergunta 1",
+        enunciado: "o que você pretende para seu futuro?",
         alternativas: [
-            "Alternativa 1",
-            "Alternativa 2"
+            "estudar e ter uma carreira de sucesso",
+            "ou continuar parado  sem pensar em seu futuro"
         ]
     },
     {
-        enunciado: "Pergunta 2",
+        enunciado: "você  prefere  ",
         alternativas: [
-            "Alternativa 1",
-            "Alternativa 2"
+            "por a mão na massa e ralar pelo seu futuro",
+            "ou continuar parado e continuar só pensando no presente"
         ]
     },
      {
-        enunciado: "Pergunta 3",
+        enunciado: " o que você gostaria  ",
         alternativas: [
-            "Alternativa 1",
-            "Alternativa 2"
+            "ser um empresário,jogador,presidente",
+            "ou ser qualquer coisa "
         ]
     },
     {
-        enunciado: "Pergunta 4",
+        enunciado: "você tem interesse algo",
         alternativas: [
-            "Alternativa 1",
-            "Alternativa 2"
+            "se tem porquê não faz do seu futuro ele",
+            "se não tem porquê  não vai atrás em ter interesse"
         ]
     },
     {
-        enunciado: "Pergunta 5",
+        enunciado: "depois disso",
         alternativas: [
-            "Alternativa 1",
-            "Alternativa 2"
+            "você prefere continuar sem fazer nada ",
+            "ou prefere ralar e pensar em seu presente "
         ]
     }
 ];
@@ -73,4 +73,10 @@ function respostaSelecionada(opcaoSelecionada){
     historiaFinal  += afirmacoes + "";
     atual++;
     mostraPergunta();
+}
+
+function mostraResultado(){
+    caixaPerguntas.textContent = "";
+    textoResultado.textContent = historiaFinal;
+    caixaAlternativas.textContent = "";
 }
